@@ -317,3 +317,7 @@ roadmap’s release-hardening stage).
 ## License
 
 Apache-2.0 — see [LICENSE](LICENSE). Model weights and licenses belong to their own artifacts.
+
+## Sponsors
+
+Compute/API credits used for project testing: <https://vsllm.cc>
